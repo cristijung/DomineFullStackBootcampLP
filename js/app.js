@@ -167,11 +167,11 @@
       renderSavedLeads();
       successBox.hidden = true;
     } catch {
-      // Ignora erro caso storage esteja bloqueado
+      // ignora erro caso storage esteja bloqueado
     }
   });
 
-  // Garante comportamento exclusivo de acordeão no FAQ em navegadores sem suporte a <details name="">
+  // garante comportamento exclusivo de acordeão no FAQ em navegadores sem suporte a <details name="">
   faqItems.forEach((item) => {
     item.addEventListener('toggle', () => {
       if (!item.open) return;
